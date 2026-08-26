@@ -54,14 +54,14 @@ persona-chatbot/
 - [ ] 페르소나 프롬프트 보완 (실제 대화해보며 어색한 답변 패턴 수정) - 필요할 때 진행
 - [ ] 대화 기록이 너무 길어질 때의 처리 방식 결정 (지금 단계에서는 불필요하면 생략 가능)
 
-## 3단계 - 간단한 웹 UI (Streamlit)
+## 3단계 - 간단한 웹 UI (Streamlit) ✅ 완료
 
-- [ ] `app.py` 작성
+- [x] `app.py` 작성
   - `st.session_state`로 대화 기록 관리 (CLI의 `messages` 리스트와 동일한 역할)
   - `st.chat_message` / `st.chat_input`으로 채팅 UI 구성
   - 1~2단계에서 검증한 시스템 프롬프트와 호출 로직을 그대로 재사용
-  - 스트리밍 응답을 `st.write_stream` 등으로 표시
-- [ ] `streamlit run app.py`로 로컬 실행 후 브라우저에서 대화 테스트
+  - 스트리밍 응답을 `st.write_stream`으로 표시
+- [x] `streamlit run app.py`로 로컬 실행 후 브라우저에서 대화 테스트
 
 **완료 기준:** 브라우저에서 채팅 UI로 대화가 가능하고, CLI 버전과 동일한 페르소나/품질로 응답한다.
 
